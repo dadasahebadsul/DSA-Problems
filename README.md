@@ -47,6 +47,7 @@ _Synced automatically by LeetCode → GitHub Sync._
 | Problem | Difficulty | Language | Solution |
 |---|---|---|---|
 <!-- leetcode-github-sync:table -->
+| [1656. Count Good Triplets](https://leetcode.com/problems/count-good-triplets/) | Easy | java | [`Easy/1656-count-good-triplets.java`](Easy/1656-count-good-triplets.java) |
 | [75. Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | java | [`Medium/75-sort-colors.java`](Medium/75-sort-colors.java) |
 | [1392. Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | Easy | java | [`Easy/1392-find-the-difference-of-two-arrays.java`](Easy/1392-find-the-difference-of-two-arrays.java) |
 | [1904. Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | java | [`Easy/1904-second-largest-digit-in-a-string.java`](Easy/1904-second-largest-digit-in-a-string.java) |
