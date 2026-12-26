@@ -1,16 +1,18 @@
 // 4212. Toggle Light Bulbs (Easy)
 // https://leetcode.com/problems/toggle-light-bulbs/
-// Runtime: 6 ms  Memory: 46 MB
+// Runtime: 4 ms  Memory: 46.1 MB
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        List<Integer>list=new ArrayList<>();
-        HashMap<Integer,Integer>map=new HashMap<>();
-        for(int i=0;i<bulbs.size();i++){
-            map.put(bulbs.get(i),map.getOrDefault(bulbs.get(i),0)+1);
+        boolean[]status=new boolean[101];
+
+        for(int bulb:bulbs){
+            status[bulb]=!status[bulb];
         }
-        for(int num:map.keySet()){
-            if(map.get(num)%2!=0){
-                list.add(num);
+
+        List<Integer>list=new ArrayList<>();
+        for(int i=0;i<status.length;i++){
+            if(status[i]){
+                list.add(i);
             }
         }
         Collections.sort(list);
