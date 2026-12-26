@@ -47,6 +47,7 @@ _Synced automatically by LeetCode → GitHub Sync._
 | Problem | Difficulty | Language | Solution |
 |---|---|---|---|
 <!-- leetcode-github-sync:table -->
+| [4212. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | java | [`Easy/4212-toggle-light-bulbs.java`](Easy/4212-toggle-light-bulbs.java) |
 | [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | java | [`Medium/672-bulb-switcher-ii.java`](Medium/672-bulb-switcher-ii.java) |
 | [319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | java | [`Medium/319-bulb-switcher.java`](Medium/319-bulb-switcher.java) |
 | [3871. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | java | [`Easy/3871-minimum-deletions-for-at-most-k-distinct-characters.java`](Easy/3871-minimum-deletions-for-at-most-k-distinct-characters.java) |
