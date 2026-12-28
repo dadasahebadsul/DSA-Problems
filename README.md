@@ -47,6 +47,7 @@ _Synced automatically by LeetCode → GitHub Sync._
 | Problem | Difficulty | Language | Solution |
 |---|---|---|---|
 <!-- leetcode-github-sync:table -->
+| [4330. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | java | [`Medium/4330-minimum-lights-to-illuminate-a-road.java`](Medium/4330-minimum-lights-to-illuminate-a-road.java) |
 | [4275. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | java | [`Easy/4275-traffic-signal-color.java`](Easy/4275-traffic-signal-color.java) |
 | [4212. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | java | [`Easy/4212-toggle-light-bulbs.java`](Easy/4212-toggle-light-bulbs.java) |
 | [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | java | [`Medium/672-bulb-switcher-ii.java`](Medium/672-bulb-switcher-ii.java) |
