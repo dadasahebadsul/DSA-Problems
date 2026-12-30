@@ -47,6 +47,7 @@ _Synced automatically by LeetCode → GitHub Sync._
 | Problem | Difficulty | Language | Solution |
 |---|---|---|---|
 <!-- leetcode-github-sync:table -->
+| [2163. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | java | [`Easy/2163-kth-distinct-string-in-an-array.java`](Easy/2163-kth-distinct-string-in-an-array.java) |
 | [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | java | [`Medium/17-letter-combinations-of-a-phone-number.java`](Medium/17-letter-combinations-of-a-phone-number.java) |
 | [4330. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | java | [`Medium/4330-minimum-lights-to-illuminate-a-road.java`](Medium/4330-minimum-lights-to-illuminate-a-road.java) |
 | [4275. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | java | [`Easy/4275-traffic-signal-color.java`](Easy/4275-traffic-signal-color.java) |
